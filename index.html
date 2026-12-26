@@ -128,4 +128,4 @@ function order(){let ids=Object.keys(cart);if(!ids.length)return alert('Añade u
 let msg='Hola Marchiori Accesorios, quiero comprar:%0A'+ids.map(id=>encodeURIComponent('• '+ITEMS[id].title+' x'+cart[id].q+' '+ITEMS[id].url)).join('%0A')+encodeURIComponent('\nPago en bolívares / pago móvil. ¿Me confirman precio y disponibilidad?');
 window.open('https://wa.me/584245595834?text='+msg,'_blank')}
 render();draw();
-</script></body></html>
+</script><div class="visitas" aria-label="Contador de visitas" style="display:flex;justify-content:center;margin:18px 0 4px"><img src="https://api.visitorbadge.io/api/visitors?path=marchioriaccesorio.github.io&label=Visitas&labelColor=%23111111&countColor=%23d63384&style=flat-square" alt="Contador de visitas" loading="lazy" style="height:24px;border-radius:6px"></div></body></html>
